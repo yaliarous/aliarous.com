@@ -53,10 +53,6 @@ h1 { font-size: clamp(3.75rem, 8.3vw, 6rem); font-weight: 650; letter-spacing: -
 .section-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 24px; margin-bottom: 36px; }
 .section-heading h2 { font-size: 1.75rem; font-weight: 600; line-height: 1.25; letter-spacing: -.04em; }
 .section-heading p { font-size: .875rem; color: var(--muted); }
-.expertise-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
-.skills > div + div { margin-top: 24px; }
-.skills dt { font-weight: 600; font-size: .875rem; margin-bottom: 3px; }
-.skills dd { color: var(--muted); line-height: 1.7; }
 .certification-list { display: flex; flex-wrap: nowrap; gap: 28px; overflow-x: auto; overscroll-behavior-x: contain; scrollbar-width: thin; scrollbar-color: var(--line) transparent; padding-block: 8px; cursor: grab; }
 .certification-list li { display: flex; flex: 0 0 208px; align-items: center; justify-content: center; }
 .certification-carousel.is-enhanced .certification-list { scrollbar-width: none; }
@@ -80,7 +76,6 @@ h1 { font-size: clamp(3.75rem, 8.3vw, 6rem); font-weight: 650; letter-spacing: -
   .client-list { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: 32px; }
   .section { padding-block: 44px; }
   .section-heading { flex-direction: column; align-items: flex-start; gap: 10px; margin-bottom: 30px; }
-  .expertise-columns { gap: 32px; }
   .certification-list { gap: 24px; }
   .contact { padding-block: 48px 56px; }
 }
@@ -95,7 +90,6 @@ h1 { font-size: clamp(3.75rem, 8.3vw, 6rem); font-weight: 650; letter-spacing: -
   h1 { font-size: clamp(3.4rem, 15vw, 4.5rem); }
   .intro-bottom > p { font-size: 1rem; }
   .client-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 24px; }
-  .expertise-columns { grid-template-columns: 1fr; gap: 24px; }
   .section-heading h2 { font-size: 1.625rem; }
   .certification-list { gap: 20px; }
   .certification-list li { flex-basis: 164px; }
@@ -111,8 +105,7 @@ h1 { font-size: clamp(3.75rem, 8.3vw, 6rem); font-weight: 650; letter-spacing: -
   .site-header { padding-block: 12px; }
   nav, .skip-link { display: none; }
   h1 { font-size: 3.5rem; }
-  .expertise-columns { grid-template-columns: 1fr 1fr; }
   .certification-list { display: grid; grid-template-columns: repeat(3, 1fr); overflow: visible; }
   .certification-list li[aria-hidden="true"] { display: none; }
-  .skills > div, .certification-list li { break-inside: avoid; }
+  .certification-list li { break-inside: avoid; }
 }
